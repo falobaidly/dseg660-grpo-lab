@@ -1,5 +1,7 @@
 # DSEG660 GRPO Lab — Reward Design with CoD
 
+**Open in Colab:** [https://colab.research.google.com/github/falobaidly/dseg660-grpo-lab/blob/main/GRPO_Lab_CoD.ipynb](https://colab.research.google.com/github/falobaidly/dseg660-grpo-lab/blob/main/GRPO_Lab_CoD.ipynb)
+
 **Report: [REPORT.md](REPORT.md)** (calibration, training measurements, held-out comparison, interpretation, figures).
 
 Qwen/Qwen3-1.7B (non-thinking mode) + Unsloth 4-bit LoRA + TRL GRPO on synthetic Chain-of-Diagnosis cases.
@@ -11,7 +13,8 @@ Qwen/Qwen3-1.7B (non-thinking mode) + Unsloth 4-bit LoRA + TRL GRPO on synthetic
 | `test_verifier.py` | correct / incorrect / malformed / ambiguous tests → `results/verifier_tests.txt` |
 | `grpo_lab.py` | stages `calib`, `train`, `eval`, `report` |
 | `make_figures.py` | result figures → `results/figures/*.png` |
-| `grpo_colab.ipynb` | Colab runner for the stages above |
+| `GRPO_Lab_CoD.ipynb` | Colab notebook with outputs: live verifier tests, results tables and figures |
+| `grpo_colab.ipynb` | Colab runner for the full GPU pipeline |
 | `lora_adapter/` | saved LoRA adapter + `adapter_config.json` |
 | `results/` | `calibration.json`, `train_meta.json`, `train_rollouts.jsonl`, `eval.json`, `summary.md`, `model_revision.txt`, `pip_freeze.txt` |
 | `REPORT.md` | report |

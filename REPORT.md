@@ -1,6 +1,7 @@
 # GRPO Lab — Reward Design with CoD
 
 **Model:** `Qwen/Qwen3-1.7B` at revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e` (non-thinking mode), Unsloth 4-bit LoRA, TRL GRPO.
+**Colab notebook (code, live verifier tests, results):** https://colab.research.google.com/github/falobaidly/dseg660-grpo-lab/blob/main/GRPO_Lab_CoD.ipynb
 **Public repository (code, adapter, results, report):** https://github.com/falobaidly/dseg660-grpo-lab
 
 **Hardware:** a single Tesla T4 (Google Colab). **Seed:** 3407. Every number below comes from `results/*.json`, produced by `grpo_lab.py`.
@@ -25,6 +26,10 @@
 `reward(completion, ref)` returns 1.0 if the extracted letter equals the reference letter. Otherwise it returns 0.0, and that includes every invalid reply. Lowercase letters are rejected on purpose, so the article "a" can never count as a choice. Evaluation uses the same function, so an invalid reply always counts as incorrect.
 
 **Test evidence** (`python test_verifier.py`, saved in `results/verifier_tests.txt`): **23/23 pass**.
+
+![verifier tests run in Colab](results/figures/verifier_tests.png)
+
+*Verifier tests run live in Google Colab (also cell 5 of the Colab notebook).*
 
 | category | examples | expected |
 |---|---|---|
